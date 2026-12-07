@@ -1,0 +1,4 @@
+SELECT country FROM country WHERE country LIKE ' A%a' ORDER BY country;
+SELECT country FROM country WHERE country LIKE '_____%n' ORDER BY country;
+SELECT country FROM country WHERE country LIKE '%n' AND LENGTH ( country ) > = 6 ORDER BY country;
+SELECT title FROM film WHERE ' %t %t %t %t ' ORDER BY title;
