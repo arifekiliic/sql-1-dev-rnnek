@@ -1,0 +1,70 @@
+CREATE TABLE employee ( 
+id INTEGER , 
+name VARCHAR ( 50 ) , 
+birthday DATE ,
+email VARCHAR ( 100 )
+) ,
+insert into empolye (id, first_name, last_name, email, birthday) values (1, 'Nathalie', 'L''Hommeau', 'nlhommeau0@canalblog.com', '6/13/2010');
+insert into empolye (id, first_name, last_name, email, birthday) values (2, 'Genovera', 'Etty', null, null);
+insert into empolye (id, first_name, last_name, email, birthday) values (3, 'Velma', 'Cozby', 'vcozby2@blogger.com', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (4, 'Morena', 'Dosdale', 'mdosdale3@jugem.jp', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (5, 'Shea', 'Shurman', 'sshurman4@goo.ne.jp', '8/4/1949');
+insert into empolye (id, first_name, last_name, email, birthday) values (6, 'Terrye', 'Dabels', 'tdabels5@blogger.com', '9/26/1967');
+insert into empolye (id, first_name, last_name, email, birthday) values (7, 'Keelia', 'O''Hartagan', 'kohartagan6@about.com', '11/9/1981');
+insert into empolye (id, first_name, last_name, email, birthday) values (8, 'Drucill', 'Layus', 'dlayus7@cdc.gov', '7/12/1931');
+insert into empolye (id, first_name, last_name, email, birthday) values (9, 'Lettie', 'Iacofo', 'liacofo8@discovery.com', '12/12/1927');
+insert into empolye (id, first_name, last_name, email, birthday) values (10, 'Valentijn', 'Gingle', 'vgingle9@xrea.com', '4/8/1954');
+insert into empolye (id, first_name, last_name, email, birthday) values (11, 'Durand', 'Morgon', 'dmorgona@sun.com', '8/25/1997');
+insert into empolye (id, first_name, last_name, email, birthday) values (12, 'Waylan', 'Lyddiard', 'wlyddiardb@drupal.org', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (13, 'Cristionna', 'Halkyard', 'chalkyardc@flavors.me', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (14, 'Darby', 'Belly', 'dbellyd@parallels.com', '8/2/2023');
+insert into empolye (id, first_name, last_name, email, birthday) values (15, 'Sebastien', 'Jerok', 'sjeroke@jiathis.com', '2/7/1982');
+insert into empolye (id, first_name, last_name, email, birthday) values (16, 'Nadya', 'Laird-Craig', 'nlairdcraigf@earthlink.net', '2/5/1904');
+insert into empolye (id, first_name, last_name, email, birthday) values (17, 'Wendeline', 'Rigglesford', 'wrigglesfordg@godaddy.com', '11/19/1973');
+insert into empolye (id, first_name, last_name, email, birthday) values (18, 'Jan', 'Stoggell', 'jstoggellh@bbb.org', '1/22/1995');
+insert into empolye (id, first_name, last_name, email, birthday) values (19, 'Wanids', 'Wanne', 'wwannei@printfriendly.com', '7/1/1973');
+insert into empolye (id, first_name, last_name, email, birthday) values (20, 'Fanchon', 'Somerville', 'fsomervillej@netlog.com', '10/2/1965');
+insert into empolye (id, first_name, last_name, email, birthday) values (21, 'Calida', 'Harmson', 'charmsonk@vk.com', '1/18/1997');
+insert into empolye (id, first_name, last_name, email, birthday) values (22, 'Valentijn', 'Glasebrook', 'vglasebrookl@thetimes.co.uk', '12/13/1905');
+insert into empolye (id, first_name, last_name, email, birthday) values (23, 'Salmon', 'Kembry', 'skembrym@microsoft.com', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (24, 'Winona', 'Pelling', 'wpellingn@hhs.gov', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (25, 'Eadmund', 'Mattessen', 'emattesseno@nps.gov', '8/9/1915');
+insert into empolye (id, first_name, last_name, email, birthday) values (26, 'Stanly', 'Bootell', 'sbootellp@altervista.org', '5/22/1903');
+insert into empolye (id, first_name, last_name, email, birthday) values (27, 'Wilma', 'Varndall', 'wvarndallq@twitpic.com', '9/30/1917');
+insert into empolye (id, first_name, last_name, email, birthday) values (28, 'Celisse', 'Janecki', 'cjaneckir@biblegateway.com', '4/4/1973');
+insert into empolye (id, first_name, last_name, email, birthday) values (29, 'Kelsy', 'Doubleday', null, '9/30/2017');
+insert into empolye (id, first_name, last_name, email, birthday) values (30, 'Marrilee', 'Allcroft', null, null);
+insert into empolye (id, first_name, last_name, email, birthday) values (31, 'Kort', 'Cottom', null, null);
+insert into empolye (id, first_name, last_name, email, birthday) values (32, 'Ellsworth', 'Hullins', 'ehullinsv@newsvine.com', '3/25/1911');
+insert into empolye (id, first_name, last_name, email, birthday) values (33, 'Lainey', 'Sparling', 'lsparlingw@prnewswire.com', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (34, 'Sutherland', 'Castel', null, '10/6/1963');
+insert into empolye (id, first_name, last_name, email, birthday) values (35, 'Mathian', 'Dunnett', 'mdunnetty@seattletimes.com', '1/12/1973');
+insert into empolye (id, first_name, last_name, email, birthday) values (36, 'Tobit', 'Ross', 'trossz@cbc.ca', '12/7/1980');
+insert into empolye (id, first_name, last_name, email, birthday) values (37, 'Jock', 'McVity', 'jmcvity10@constantcontact.com', '3/9/2011');
+insert into empolye (id, first_name, last_name, email, birthday) values (38, 'Kennan', 'Vicarey', 'kvicarey11@dailymail.co.uk', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (39, 'Desmond', 'Shankster', 'dshankster12@typepad.com', '9/21/1959');
+insert into empolye (id, first_name, last_name, email, birthday) values (40, 'Emelita', 'Baterip', 'ebaterip13@facebook.com', '3/7/1966');
+insert into empolye (id, first_name, last_name, email, birthday) values (41, 'Prissie', 'Gunstone', 'pgunstone14@webs.com', '5/11/2001');
+insert into empolye (id, first_name, last_name, email, birthday) values (42, 'Justine', 'Lithgow', 'jlithgow15@china.com.cn', '5/10/1997');
+insert into empolye (id, first_name, last_name, email, birthday) values (43, 'Tallie', 'Mc Gorley', 'tmcgorley16@moonfruit.com', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (44, 'Kennan', 'Jefferys', 'kjefferys17@howstuffworks.com', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (45, 'Nicola', 'Villaron', 'nvillaron18@webmd.com', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (46, 'Aldwin', 'Fierro', 'afierro19@fotki.com', '2/11/1991');
+insert into empolye (id, first_name, last_name, email, birthday) values (47, 'Joe', 'Traviss', 'jtraviss1a@vinaora.com', '1/13/1941');
+insert into empolye (id, first_name, last_name, email, birthday) values (48, 'Jessie', 'Mylan', 'jmylan1b@booking.com', null);
+insert into empolye (id, first_name, last_name, email, birthday) values (49, 'Coralyn', 'Folder', 'cfolder1c@jigsy.com', '11/14/1969');
+insert into empolye (id, first_name, last_name, email, birthday) values (50, 'Deirdre', 'Hought', 'dhought1d@ow.ly', '10/22/2019');
+SELECT COUNT ( * ) FROM employe;
+-- id' ye göre name ve email güncelle 
+UPDATE employe 
+SET name = '  Ali Veli ' , email = ' ali@example, 
+WHERE id = 1 ;
+-- name' ye göre birthday ve email güncelle 
+UPDAT employe 
+SET birthaday = ' 1995-10-20 ', email = yeniayeşe@example
+WHERE name = ' Ayşe Yılmaz ' ;
+-- id'ye göre sil 
+DELETE FROM employe WHERE id = 10 ;
+-- name' ye göre si
+DELETE FROM employe WHERE namme = ' Ali Veli ' ;
+
